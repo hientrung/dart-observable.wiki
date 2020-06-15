@@ -1,1 +1,3 @@
+[Example observer widget](https://github.com/hientrung/dart-observable/blob/master/example/README.md)
+
 TODO: updating...
