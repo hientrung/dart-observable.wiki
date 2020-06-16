@@ -48,9 +48,9 @@ a.isValid.message;
 There are some built-in Validator, see its [document](../Validator).  
 The object `isValid` is only created if you have to use it, to make better performance.
 ### Others
-`oldValue`: get previous value
-`modified`: get status value has changed
-`notify()`: in-case you're observable for an object (List, Map, ...) then you should call notify() after you update object, because the `value` can not know object child's changed
+- `oldValue`: get previous value
+- `modified`: get status value has changed
+- `notify()`: in-case you're observable for an object (List, Map, ...) then you should call notify() after you update object, because the `value` can not know object child's changed
 ```dart
 var l = <String>[];
 var a = Observable(l);
