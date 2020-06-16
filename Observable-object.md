@@ -45,7 +45,7 @@ a.isValid.value;
 //get message of validation
 a.isValid.message;
 ```
-There are some built-in Validator, see its [document](/Validator).  
+There are some built-in Validator, see its [document](../Validator).  
 The object `isValid` is only created if you have to use it, to make better performance.
 ### Others
 `oldValue`: get previous value
