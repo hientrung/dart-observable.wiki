@@ -54,7 +54,7 @@ a.isValid.value;
 a.isValid.message;
 ```
 There are some built-in Validator, see its [document](../Validator).  
-The object `isValid` is only created if you have to use it, to make better performance.
+To make better performance, the object `isValid` is only created and run/re validate if you have to use it (listen or get status).
 ### Others
 - `oldValue`: get previous value
 - `modified`: get status value has changed
